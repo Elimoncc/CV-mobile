@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhesica Cespedes | Portafolio</title>
+    <link rel="icon" type="image/x-icon" href="img/alas doradas.jpg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="site-nav">
+            <div class="brand">
+                <h1>Jhesica Cespedes Encinas</h1>
+                <a href="https://github.com/Elimoncc" target="_blank" rel="noopener noreferrer" class="github-link"
+                    aria-label="Mi perfil en GitHub">
+                    <img src="img/iconos/github-icon.svg" alt="GitHub" class="github-icon">
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#portafolio">Portafolio</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="welcome" class="hero">
+            <div class="hero-content">
+                <img src="img/personal.jpg" alt="Foto de Jhesica" class="gatom">
+
+                <h2>Estudiante de Ingeniería Informática</h2>
+
+                <p class="about-me">
+                    ¡Hola! Soy Jhesica, una estudiante apasionada por la tecnología en la Universidad Mayor de San
+                    Simón. Me encanta cómo el código puede transformar ideas en realidad y me motiva cada día a aprender más.
+                    Desde programación funcional y POO hasta bajo nivel, pruebas unitarias y trabajo en equipo ágil (Scrum),
+                    todo me fascina. Pero lo que realmente me enciende es el mundo de las redes: conectar personas,
+                    compartir conocimiento y ver cómo la tecnología une comunidades.
+                    Estoy en constante aprendizaje, construyendo proyectos que me desafían y soñando con contribuir
+                    a algo más grande. ¿Te animas a charlar de código o colaborar en algo interesante?
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#portafolio" class="btn-primary">Ver mis proyectos</a>
+                </div>
+            </div>
+        </section>
+
+    
+        <section id="formacion" class="section-curriculum">
+            <div class="curriculum-grid">
+
+                <!-- Formación Académica -->
+                <div class="curriculum-card card-formacion">
+                    
+                    <h2>Formación Académica</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h3>Ingeniería Informática</h3>
+                                <p class="timeline-institution">Universidad Mayor de San Simón</p>
+                                <span class="timeline-date">2024 – Actualidad</span>
+                                <h3>Programacion en Java</h3>
+                                <p class="timeline-institution">TodoCode Academy</p>
+                                <span class="timeline-date">2024 – 2025</span>
+                                <h3>Redes de Computadoras</h3>
+                                <p class="timeline-institution">NASeros</p>
+                                <span class="timeline-date">2026 – Actualidad</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experiencia en Trabajo en Equipo -->
+                <div class="curriculum-card card-experiencia">
+                
+                    <h2>Experiencia en Equipo</h2>
+                    
+                        <div class="project-card">
+                            <p class="experience-desc">
+                                Participación en proyectos académicos bajo metodología
+                                <strong>Scrum</strong>, incluyendo:
+                            </p>
+                            <ul class="experience-list">
+                                <li>Planificación de sprints</li>
+                                <li>Definición de historias de usuario</li>
+                                <li>Modelado UML</li>
+                                <li>Desarrollo colaborativo</li>
+                            </ul>
+                            <div class="scrum-badge">
+                                <span>Metodología Ágil · Scrum</span>
+                            </div>
+                        </div>
+                    
+                </div>
+
+                <!-- Intereses Profesionales -->
+                <div class="curriculum-card card-intereses">
+                    <h2>Intereses Profesionales</h2>
+                    <div class="interests-grid">
+                        <div class="interest-item">
+                            <span class="interest-label">Ingeniería de Software</span>
+                        </div>
+                        <div class="interest-item">
+                            <span class="interest-label">Desarrollo Backend</span>
+                        </div>
+                        <div class="interest-item">
+                            <span class="interest-label">Calidad y Arquitectura de Software</span>
+                        </div>
+                        <div class="interest-item">
+                            <span class="interest-label">Ciberseguridad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portafolio" class="section-projects">
+            <h2>Proyectos Académicos Destacados</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Sistema de Recetas Saludables – Java (TDD)</h3>
+                    <ul>
+                        <li>Desarrollo bajo metodología TDD (Red-Green-Refactor).</li>
+                        <li>Implementación de pruebas unitarias con JUnit y Mockito.</li>
+                        <li>Validación de reglas de negocio y filtrado dinámico por ingredientes.</li>
+                        <li>Aplicación de principios de diseño orientado a objetos.</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <h3>Sistema de Gestión de Productos – Assembly x86 (Radasm)</h3>
+                    <ul>
+                        <li>Desarrollo de aplicación en ensamblador x86 con interfaz básica.</li>
+                        <li>Implementación de registro y administración de productos.</li>
+                        <li>Manejo manual de memoria y estructuras de datos.</li>
+                        <li>Compilación y ejecución en entorno Radasm.</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <h3>Juego tipo Snake – Assembly 8086 (emu8086)</h3>
+                    <ul>
+                        <li>Desarrollo completo del juego utilizando ensamblador 8086.</li>
+                        <li>Implementación de lógica de movimiento en tiempo real.</li>
+                        <li>Sistema de detección de colisiones y contador dinámico de puntuación.</li>
+                        <li>Manipulación directa de memoria y renderizado en modo texto.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-skills">
+            <h2>Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <img src="img/logoApp/javaO-removebg-preview.png" alt="Logo Java">
+                    <span>Java</span>
+                </div>
+                <div class="skill-item">
+                    <img src="img/logoApp/asm-removebg-preview.png" alt="Logo ASM">
+                    <span>Assembly</span>
+                </div>
+                <div class="skill-item">
+                    <img src="img/logoApp/haskellO.png" alt="Logo Haskell">
+                    <span>Haskell</span>
+                </div>
+                <div class="skill-item">
+                    <img src="img/logoApp/python.png" alt="Logo Python">
+                    <span>Python</span>
+                </div>
+                <div class="skill-item">
+                    <img src="img/logoApp/c++.png" alt="Logo C++">
+                    <span>C++</span>
+                </div>
+                <div class="skill-item">
+                    <img src="img/logoApp/mysql.png" alt="Logo MySQL">
+                    <span>MySQL</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section-contact">
+            <h2>Contactame</h2>
+            <p class="lead-text">
+                ¿Quieres colaborar en algún proyecto o simplemente charlar de código? ¡Escríbeme!
+            </p>
+            <form class="contact-form" action="https://formspree.io/f/mdawwvpj" method="POST">
+                <input type="text" name="nombre" placeholder="NOMBRE" required>
+                <input type="email" name="email" placeholder="EMAIL" required>
+                <textarea name="mensaje" placeholder="ESCRIBIR UN MENSAJE..." rows="5" required></textarea>
+                <button type="submit" class="button">Enviar</button>
+                <input type="hidden" name="_next" value="https://Elimoncc.github.io/nombre-de-tu-repo">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - Diseñado y Desarrollado por Jhesica Cespedes</p>
+        <p id="contact">Contacto: (+591) 65502953</p>
+        <p>Cochabamba, Bolivia</p>
+        <p>Redes sociales:</p>
+        <div class="social-links" id="redes">
+            <a href="https://www.facebook.com/jhesica.cespedesencinas" target="_blank" rel="noopener noreferrer" class="red">
+                <img src="img/iconos/facebook.png" alt="Facebook">
+            </a>
+            <a href="mailto:bejhesce@gmail.com" target="_blank" rel="noopener noreferrer">
+                <img src="img/iconos/email.png" alt="Email">
+            </a>
+            <a href="https://www.linkedin.com/in/jhesica-cespedes-encinas-3129293b7" target="_blank" rel="noopener noreferrer">
+                <img src="img/iconos/link-removebg-preview.png" alt="Linkedin">
+            </a>
+            <a href="https://github.com/Elimoncc" target="_blank" rel="noopener noreferrer">
+                <img src="img/iconos/github.png" alt="GitHub">
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
